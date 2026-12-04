@@ -1,0 +1,48 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1795523902168,
+      "tag": "0001_initial",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1795523902168,
+      "tag": "0002_formats_and_drafts",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1795800041794,
+      "tag": "0003_add_submitted_at_to_drafts",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1795803919846,
+      "tag": "0004_add_settings_table",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1796109054710,
+      "tag": "0005_add_drive_folder_url_to_drafts",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1796273025201,
+      "tag": "0006_add_process_requested_at_to_drafts",
+      "breakpoints": true
+    }
+  ]
+}
